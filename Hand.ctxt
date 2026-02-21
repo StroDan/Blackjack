@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Hand
+comment1.params=
+comment1.target=Hand()
+comment2.params=hand
+comment2.target=Hand(java.util.ArrayList)
+comment3.params=
+comment3.target=java.util.ArrayList\ getHand()
+comment4.params=
+comment4.target=boolean\ itsBJ()
+comment5.params=
+comment5.target=boolean\ survive5Cards()
+comment6.params=
+comment6.target=void\ clearHands()
+comment7.params=c
+comment7.target=void\ addCard(Card)
+comment8.params=
+comment8.target=int\ getValue()
+comment9.params=
+comment9.target=java.lang.String\ toString()
+numComments=10

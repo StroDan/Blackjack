@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=Player
+comment1.params=
+comment1.target=Player()
+comment10.params=
+comment10.target=java.lang.String\ toString()
+comment2.params=ph\ money
+comment2.target=Player(Hand,\ int)
+comment3.params=
+comment3.target=Hand\ givePlayerCards()
+comment4.params=
+comment4.target=java.lang.String\ playerHand()
+comment5.params=
+comment5.target=int\ playerBalance()
+comment6.params=
+comment6.target=int\ playerMoney()
+comment7.params=amount
+comment7.target=void\ addPlayerMoney(int)
+comment8.params=
+comment8.target=int\ playerBet()
+comment9.params=amount
+comment9.target=void\ setBet(int)
+numComments=11

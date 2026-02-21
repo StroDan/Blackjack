@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Shoe
+comment1.params=n
+comment1.target=Shoe(int)
+comment2.params=chooseDeck
+comment2.target=Shoe(java.util.ArrayList)
+comment3.params=
+comment3.target=java.util.ArrayList\ getChooseDeck()
+comment4.params=n
+comment4.target=void\ shuffle(int)
+comment5.params=
+comment5.target=Card\ drawCard()
+comment6.params=
+comment6.target=java.lang.String\ toString()
+numComments=7

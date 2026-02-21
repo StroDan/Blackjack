@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Card
+comment1.params=
+comment1.target=Card()
+comment2.params=r\ s\ v
+comment2.target=Card(java.lang.String,\ java.lang.String,\ int)
+comment3.params=
+comment3.target=java.lang.String\ getRank()
+comment4.params=
+comment4.target=int\ getValue()
+comment5.params=
+comment5.target=java.lang.String\ getSuit()
+comment6.params=setEleven
+comment6.target=void\ setAce(boolean)
+comment7.params=
+comment7.target=java.lang.String\ toString()
+numComments=8
